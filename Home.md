@@ -12,3 +12,6 @@ https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins+as+a+Windows+service
 http://localhost:8080
 
 https://github.com/chuv2/jenkins
+
+## To do:
+document more setup of Jenkins
