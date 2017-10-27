@@ -2,6 +2,7 @@
 * cmder
 * git
 * Jenkins for Windows
+* VSCode / Eclipse
 
 ## Links
 https://jenkins.io/download/
