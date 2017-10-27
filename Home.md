@@ -1,4 +1,4 @@
-## Installation Requirements
+## Installation Assumptions
 * cmder
 * git
 * Jenkins for Windows
