@@ -12,6 +12,12 @@ https://yurisubach.com/2016/07/14/jersey-dockerize/
 
 https://store.docker.com/editions/community/docker-ce-desktop-windows
 
+http://www.vogella.com/tutorials/REST/article.html
+
+http://crunchify.com/create-very-simple-jersey-rest-service-and-send-json-data-from-java-client/
+
+https://spring.io/guides/gs/rest-service/
+
 ## Development Links
 http://localhost:8080
 
