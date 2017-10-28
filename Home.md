@@ -19,6 +19,8 @@ http://crunchify.com/create-very-simple-jersey-rest-service-and-send-json-data-f
 
 https://spring.io/guides/gs/rest-service/
 
+https://docs.microsoft.com/en-us/azure/jenkins/install-jenkins-solution-template
+
 ## Development Links
 http://localhost:8080
 
